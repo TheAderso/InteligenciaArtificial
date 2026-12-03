@@ -1,0 +1,24 @@
+ALGORITMO PARA ORDENAR TRES NÚMEROS DE MENOR A MAYOR
+
+Idea del algoritmo: Para desarrollar este algoritmo, me basé en el funcionamiento de una recta numérica, donde los números menores se encuentran a la izquierda y los mayores a la derecha. A partir de esta idea, decidí comparar los tres números e intercambiar sus posiciones cuando fuera necesario, teniendo en cuanta que el numero mas cercano al 0 es el menor y el mas alejado el mayor.
+
+Ejemplo: A = 8, B = 3, C = 5
+
+                 B       C           A
+                 ↓       ↓           ↓
+    <|---|---|---|---|---|---|---|---|---|---|>
+     0   1   2   3   4   5   6   7   8   9   10
+
+    Menor ------------------------------> Mayor
+
+Primera comparación: 8 > 3. Se intercambian.
+
+A = 3, B = 8, C = 5
+
+Segunda comparación: 8 > 5. Se intercambian.
+
+A = 3, B = 5, C = 8
+
+Tercera comparación: 3 > 5. Es falso, no se intercambian.
+
+Resultado final: 3, 5, 8.
