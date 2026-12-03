@@ -1,0 +1,78 @@
+PROYECTO PARCHE — FINANZAS COMPARTIDAS
+
+Presentación y enlaces de acceso
+
+Nombre del proyecto:
+PARCHE — Finanzas Compartidas.
+
+Eslogan:
+“La plata compartida, sin complicaciones”.
+
+Descripción:
+PARCHE es un proyecto digital fintech desarrollado como parte del proceso formativo en Riwi. Su propósito es facilitar la administración de dinero compartido, la división de gastos y los pagos entre personas en Colombia.
+
+La propuesta busca combinar funcionalidades de plataformas como Revolut, Splitwise y Apple Wallet, creando un ecosistema financiero social que permita gestionar gastos grupales, crear bolsillos de ahorro compartido, administrar cuentas conjuntas y realizar solicitudes de dinero desde una misma aplicación.
+
+Su principal propuesta de innovación es PARCHE TAP, un sistema de datáfono digital multipersona que busca permitir el cobro de una misma factura entre diferentes participantes, utilizando distintos métodos de pago.
+
+Publicación directa en Lovable:
+https://pixel-perfect-replay-89861.lovable.app
+
+Repositorio del proyecto en GitHub:
+https://github.com/TheAderso/InteligenciaArtificial
+
+Tecnologías y herramientas:
+
+* Lovable: herramienta utilizada para construir y publicar la aplicación web mediante inteligencia artificial.
+* GitHub: plataforma destinada al almacenamiento, versionamiento y gestión del código fuente.
+* React: biblioteca para el desarrollo de interfaces interactivas.
+* TypeScript: lenguaje utilizado para mejorar la estructura y seguridad del código.
+* Tailwind CSS: herramienta para el diseño visual y responsive de la aplicación.
+* Supabase y PostgreSQL: tecnologías contempladas para la gestión de la base de datos, autenticación y almacenamiento de información.
+* Supabase Realtime: tecnología contemplada para la actualización de información en tiempo real.
+* Lucide Icons: biblioteca de iconos para la interfaz gráfica.
+
+Principales funcionalidades del proyecto:
+
+* PARCHE TAP: datáfono digital multipersona para gestionar el cobro de facturas compartidas mediante diferentes métodos de pago.
+* PARCHE BILLS: sistema inteligente para dividir cuentas y gastos entre varias personas.
+* PARCHE POCKETS: creación y administración de bolsillos de ahorro compartido.
+* PARCHE JOINT: gestión de cuentas conjuntas para parejas, familias, amigos o compañeros de vivienda.
+* PARCHE KEYS: gestión de identificadores financieros inspirados en el sistema colombiano de llaves de Bre-B.
+* Transferencias y solicitudes: gestión de envíos y solicitudes de dinero.
+* Actividad e historial: consulta de movimientos, gastos, aportaciones y comprobantes.
+* Dashboard financiero: visualización centralizada de saldos, deudas y gastos compartidos.
+
+Descripción técnica:
+PARCHE se plantea como una aplicación web interactiva y responsive, diseñada bajo una metodología mobile-first, con una identidad visual moderna, minimalista y orientada al sector financiero colombiano.
+
+El proyecto cuenta con una versión publicada en Lovable para consultar su experiencia directamente desde el navegador. Su código fuente estará disponible en el repositorio de GitHub indicado, una vez se complete su publicación.
+
+La arquitectura propuesta contempla autenticación de usuarios, almacenamiento de información, actualizaciones en tiempo real y políticas de seguridad para proteger los datos financieros.
+
+Asimismo, se plantea una arquitectura preparada para futuras integraciones con Bre-B, pasarelas de pago, proveedores de adquirencia y soluciones SoftPOS.
+
+¿Cómo consultar el proyecto?
+
+1. Abrir el enlace de Lovable para visualizar la aplicación publicada.
+2. Explorar las diferentes secciones y funcionalidades disponibles dentro del prototipo.
+3. Abrir el enlace de GitHub para consultar los archivos y el código fuente una vez publicados.
+4. Para consultar la experiencia visual e interactiva, utilizar principalmente el enlace de Lovable.
+
+Enlaces:
+
+Aplicación publicada:
+https://pixel-perfect-replay-89861.lovable.app
+
+Código fuente:
+https://github.com/TheAderso/InteligenciaArtificial
+
+Autor:
+Ayder Alfonso Arrieta Ricardo.
+
+Nota:
+PARCHE es un prototipo fintech desarrollado con fines formativos y de demostración. Las operaciones financieras de su primera versión son simuladas y no representan transacciones bancarias reales.
+
+Las integraciones con Bre-B, tarjetas bancarias y sistemas de datáfono digital forman parte de la propuesta de evolución del proyecto y requieren proveedores financieros autorizados para su implementación real.
+
+Las funcionalidades disponibles deben verificarse directamente en la aplicación publicada.
